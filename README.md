@@ -40,15 +40,7 @@ gui-homework/
 
 ### Windows
 
-**1. Установите Python**
-
-Скачайте и установите Python с официального сайта: https://www.python.org/downloads/
-
-Во время установки отметьте пункт **Add Python to PATH**.
-
-Также потребуется Git: https://git-scm.com/downloads
-
-**2. Скачайте проект**
+**1. Скачать репозиторий**
 
 Откройте PowerShell и выполните команды:
 
@@ -57,7 +49,7 @@ git clone https://github.com/lizzwrqs/gui-homework.git
 cd gui-homework
 ```
 
-**3. Создайте виртуальное окружение**
+**4. Создать виртуальное окружение**
 
 ```powershell
 py -m venv .venv
@@ -69,7 +61,7 @@ py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-**4. Установите зависимости**
+**4. Установка зависимостей**
 
 ```powershell
 python -m pip install --upgrade pip
@@ -78,30 +70,21 @@ pip install -r requirements.txt
 
 ### Linux (Ubuntu)
 
-**1. Установите необходимые компоненты**
-
-Откройте терминал и выполните:
-
-```bash
-sudo apt update
-sudo apt install python3 python3-venv python3-tk git
-```
-
-**2. Скачайте проект**
+**1. Скачать репозиторий**
 
 ```bash
 git clone https://github.com/lizzwrqs/gui-homework.git
 cd gui-homework
 ```
 
-**3. Создайте и активируйте виртуальное окружение**
+**3. Создать и активировать виртуальное окружение**
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-**4. Установите зависимости**
+**4. Установка зависимостей**
 
 ```bash
 python -m pip install --upgrade pip
